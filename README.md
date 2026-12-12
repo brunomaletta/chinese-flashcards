@@ -8,6 +8,6 @@ After installing this version, open **Zijian → Check for updates**. When an up
 
 ## Ginkgo flashcards
 
-[Download Ginkgo 1.4.1 for Android](https://github.com/brunomaletta/chinese-flashcards/releases/download/flashcards-v1.4.1/Ginkgo.apk)
+[Download Ginkgo 1.5.0 for Android](https://github.com/brunomaletta/chinese-flashcards/releases/download/flashcards-v1.5.0/Ginkgo.apk)
 
-When you tap **Add to Ginkgo** in Zijian, Ginkgo opens. Choose a deck, then select the flashcards that should receive the word and its sentence, or create a new card. To keep up with your Boya course, open Ginkgo settings and tap **Add Class N**. If you need to set your starting range, choose **Add flashcards → Boya** first. The included course goes through Class 17.
+When you tap **Add to Ginkgo** in Zijian, Ginkgo opens. Choose a deck, then select the flashcards that should receive the word and its sentence, or create a new card. To keep up with your Boya course, open Ginkgo settings and tap **Add next class**. If you need to set your starting range, choose **Add flashcards → Boya** first. The included course goes through Class 30.
