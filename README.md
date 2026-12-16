@@ -1,6 +1,6 @@
 # Zijian
 
-[Download Zijian 1.5.2 for Android](https://github.com/brunomaletta/chinese-flashcards/releases/download/reader-v1.5.2/Zijian.apk)
+[Download Zijian 1.6.0 for Android](https://github.com/brunomaletta/chinese-flashcards/releases/download/reader-v1.6.0/Zijian.apk)
 
 Zijian installs over Boya Reader. On a Galaxy S25, open **Zijian → Reader & settings** and choose it as the digital assistant. In Settings → Advanced features → Side button, set Long press to Digital assistant. Hold the side button over a Chinese page to highlight its words. Tap a highlighted word to see its pinyin and meaning or choose **Add to Ginkgo**. Tap **Pinyin** or **English** to apply that mode across the screen. Tap the active button again to return to highlighted Chinese. Pinyin uses a consistent font size within a line and places each syllable where its Chinese character was. A faint square marks each character’s position. Tap any syllable to open its word. English replaces the Chinese lines in place. English wraps within the available space in each column. If a title still cannot fit at a readable size, tap **Full text ↗** after turning **Live** off. Pinch to zoom and drag to pan. To translate a passage, hold the first word, drag to the last word, and release. Pinyin appears above each Chinese character and English underneath, in the box beside the toolbar. Hold and drag **Zijian** to move the toolbar. It remembers the position you choose. English works offline after the initial language model download.
 
@@ -16,7 +16,13 @@ To turn on Enhanced, tap **Download & enable Enhanced**. Keep this screen open w
 
 If you already have HY-MT1.5-1.8B-Q4_K_M.gguf, you can choose **Import existing .gguf** instead. Zijian checks it offline. If parts are missing or damaged, **Repair & enable** shows how much still needs downloading. The file in Downloads remains untouched. Once you see **Enhanced · Selected**, you can delete the original download.
 
-PaddleOCR measures each camera line’s angle separately, so slanted rows on a book page can still be recognized. After taking a photo, tap **↻** to rotate clockwise and scan again. Outlines fit individual characters and leave tight edges open. Tap any character in a recognized word to look up the word. Pinch to zoom and drag to pan.
+## Reading a photo
+
+Take a photo from the dictionary camera. PaddleOCR follows tilted lines on a book page. Tap **Pinyin** to replace recognized characters with their readings, or **English** to translate the whole picture in place. Tap the active button again for the original Chinese. Both readers use the translation mode selected in **Reading & translation**.
+
+Tap a word or syllable for its definition, **Open dictionary page** or **Add to Ginkgo**. Tap an English sentence to see the full translation and choose a Chinese word. Hold and drag across words for a passage. Pinch to zoom, drag to pan, or hold **Zijian** to move the bar. The photo and screen readers remember their bar positions separately.
+
+The camera bar has **↻** in the Live button’s position. Rotate to rescan the same photo, or tap **Retake** to take a new one. Use **×** to exit.
 
 ## Offline dictionary
 
