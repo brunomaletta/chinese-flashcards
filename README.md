@@ -1,6 +1,6 @@
 # Zijian
 
-[Download Zijian 1.5.0 for Android](https://github.com/brunomaletta/chinese-flashcards/releases/download/reader-v1.5.0/Zijian.apk)
+[Download Zijian 1.5.1 for Android](https://github.com/brunomaletta/chinese-flashcards/releases/download/reader-v1.5.1/Zijian.apk)
 
 Zijian installs over Boya Reader. On a Galaxy S25, open **Zijian → Reader & settings** and choose it as the digital assistant. In Settings → Advanced features → Side button, set Long press to Digital assistant. Hold the side button over a Chinese page to highlight its words. Tap a highlighted word to see its pinyin and meaning or choose **Add to Ginkgo**. Tap **Pinyin** or **English** to apply that mode across the screen. Tap the active button again to return to highlighted Chinese. Pinyin uses a consistent font size within a line and places each syllable where its Chinese character was. A faint square marks each character’s position. Tap any syllable to open its word. English replaces the Chinese lines in place. English wraps within the available space in each column. If a title still cannot fit at a readable size, tap **Full text ↗** after turning **Live** off. Pinch to zoom and drag to pan. To translate a passage, hold the first word, drag to the last word, and release. Pinyin appears above each Chinese character and English underneath, in the box beside the toolbar. Hold and drag **Zijian** to move the toolbar. It remembers the position you choose. English works offline after the initial language model download.
 
@@ -10,7 +10,9 @@ Open **Reader & settings → Reading & translation** to change engines. PaddleOC
 
 **Fast** uses Google’s on-device translation. **Enhanced** shows the first translation, then replaces each phrase with Tencent HY-MT as it finishes. In Live, scrolling cancels work for the old page. The reader keeps recent results in memory. Check names, numbers and discounts against the original.
 
-To turn on Enhanced, choose **Download model** and return to **Import .gguf and enable Enhanced**. Select HY-MT1.5-1.8B-Q4_K_M.gguf in Downloads. The file is 1.13 GB. Allow 2.3 GB during import. Zijian verifies the model before enabling it. You can delete the browser download afterward. The model terms are in **Model terms & licenses**. With the model imported, English can work without Google's pack.
+To turn on Enhanced, tap **Download & enable Enhanced**. Keep this screen open while Zijian downloads the 1.13 GB model from ModelScope, verifies it and enables Enhanced automatically. Use Wi-Fi and allow about 1.2 GB of free space. You can pause and resume. See **Model terms & licenses** for the terms. The installed model can translate offline even if Google's pack is unavailable.
+
+If you already have HY-MT1.5-1.8B-Q4_K_M.gguf, you can choose **Import existing .gguf** instead. Zijian checks it offline. If parts are missing or damaged, **Repair & enable** shows how much still needs downloading. The file in Downloads remains untouched. Once you see **Enhanced · Selected**, you can delete the original download.
 
 After taking a photo, tap **↻** to rotate clockwise and scan again. Outlines fit individual characters and leave tight edges open. Tap any character in a recognized word to look up the word. Pinch to zoom and drag to pan.
 
