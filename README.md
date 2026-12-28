@@ -1,6 +1,6 @@
 # Zijian
 
-[Download Zijian 1.8.0 for Android](https://github.com/brunomaletta/chinese-flashcards/releases/download/reader-v1.8.0/Zijian.apk)
+[Download Zijian 1.9.0 for Android](https://github.com/brunomaletta/chinese-flashcards/releases/download/reader-v1.9.0/Zijian.apk)
 
 Zijian installs over Boya Reader. On a Galaxy S25, open **Zijian → Reader & settings** and choose it as the digital assistant. In Settings → Advanced features → Side button, set Long press to Digital assistant. Hold the side button over a Chinese page to highlight its words. Tap a highlighted word to see its pinyin and meaning or choose **Add to Ginkgo**. Tap **Pinyin** or **English** to apply that mode across the screen. Tap the active button again to return to highlighted Chinese. Pinyin uses a consistent font size within a line and places each syllable where its Chinese character was. A faint square marks each character’s position. Tap any syllable to open its word. English replaces the Chinese lines in place. English wraps within the available space in each column. If a title still cannot fit at a readable size, tap **Full text ↗** after turning **Live** off. Pinch to zoom and drag to pan. To translate a passage, hold the first word, drag to the last word, and release. Pinyin appears above each Chinese character and English underneath, in the box beside the toolbar. Hold and drag **Zijian** to move the toolbar. It remembers the position you choose. English works offline after the initial language model download.
 
@@ -27,6 +27,10 @@ English wraps to the visible part of a photo when you finish zooming or panning.
 The camera bar has **↻** in the Live button’s position. Rotate to rescan the same photo, or tap **Retake** to take a new one. Use **×** to exit.
 
 ## Offline dictionary
+
+Tap the **Radical** row under **Writing & radicals** to browse characters that share the selected character’s primary dictionary radical. For a word like 你好, select 你 or 好 first. Tap any result for its full dictionary entry. Back takes you to the same place in the list.
+
+On the dictionary home screen, clear the search and choose **All → Browse radicals**. Search the 214 groups by shape, character or English name. For example, 水, 氵, 海 and “water” lead to the same group. **All strokes** lets you filter by the total number of strokes in the character. All radical lookups work offline.
 
 On a single character’s page, tap **Words with 学** (or the character you opened) to see words that contain it. **All** includes the character anywhere in a word, including the middle of 留学生. Choose **Starts with** for words like 学习 or **Ends with** for words like 大学. Tap any result for its full entry. Back returns to the same place in the list.
 
